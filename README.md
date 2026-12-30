@@ -1,6 +1,6 @@
 <div align="center">
   <h1> :wave: Hey there, I'm Dmitry Sosin :smile: </h1>
-  <h3>Frontend Developer and Student from Russia <img width="20px" src="https://github.com/Dima-Sosin/Dima-Sosin/assets/127529532/4b3ce706-4eb4-4fd2-b2e7-35d9db53d08a"></h3>
+  <h3>Web Developer and Student from Russia <img width="20px" src="https://github.com/Dima-Sosin/Dima-Sosin/assets/127529532/4b3ce706-4eb4-4fd2-b2e7-35d9db53d08a"></h3>
   <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
 </div>
 
@@ -8,8 +8,8 @@
 
 ## :man_technologist: About Me :
 <ul>
-  <li>I am a young frontend developer from Russia <img width="20px" src="https://github.com/Dima-Sosin/Dima-Sosin/assets/127529532/4b3ce706-4eb4-4fd2-b2e7-35d9db53d08a"></li>
-  <li>I am a student of TUSUR University <img height="20px" src="https://design.tusur.ru/i/c/branding/17.png"></li>
+  <li>I am a young web developer from Russia <img width="20px" src="https://github.com/Dima-Sosin/Dima-Sosin/assets/127529532/4b3ce706-4eb4-4fd2-b2e7-35d9db53d08a"></li>
+  <li>I graduated TUSUR <img height="20px" src="https://design.tusur.ru/i/c/branding/17.png"> and TPU <img height="20px" src="https://upload.wikimedia.org/wikipedia/commons/b/be/Логотип_Томского_политехнического_университета.png"></li>
   <li>I really like programming :computer:</li>
   <li>I like to read fantastic books 📖 and watch TV series 📺</li>
 </ul>
@@ -17,7 +17,7 @@
 ---
 
 ## :hammer_and_wrench: Languages and Tools :
-### Web technologies :
+### Frontend technologies :
 <table width="100%">
   <tr>
     <td align="center" width="110" height="90">
@@ -107,6 +107,40 @@
     <td align="center" width="110" height="90">
       <img src="https://github.com/devicons/devicon/blob/master/icons/threejs/threejs-original.svg" alt="AntDesign" width="60" height="60" />
       <br>Three.js
+    </td>
+  </tr>
+</table>
+
+### Backend technologies :
+<table width="100%">
+  <tr>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="HTML" alt="HTML" width="60" height="60"/>
+      <br>Python
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain-wordmark.svg"  title="CSS" alt="CSS" width="60" height="60"/>
+      <br>Django
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/djangorest/djangorest-original.svg" alt="JavaScript" width="60" height="60"/>
+      <br>DjangoRest
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original.svg" alt="TypeScript" width="60" height="60"/>
+      <br>Kafka
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" alt="React" width="60" height="60"/>
+      <br>MySQL
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" alt="Redux " width="60" height="60"/>
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" alt="MobX " width="60" height="60"/>
+      <br>Redis
     </td>
   </tr>
 </table>
