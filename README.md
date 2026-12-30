@@ -59,7 +59,7 @@
       <br>NPM
     </td>
     <td align="center" width="110" height="90">
-      <img src="https://vitejs.dev/logo.svg" alt="Vite"  width="60" height="60"/>
+      <img src="https://github.com/devicons/devicon/blob/master/icons/vitejs/vitejs-original.svg" alt="Vite"  width="60" height="60"/>
       <br>Vite
     </td>
     <td align="center" width="110" height="90">
@@ -141,6 +141,20 @@
     <td align="center" width="110" height="90">
       <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" alt="MobX " width="60" height="60"/>
       <br>Redis
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="HTML" alt="HTML" width="60" height="60"/>
+      <br>TypeScript
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original-wordmark.svg"  title="CSS" alt="CSS" width="60" height="60"/>
+      <br>Express.js
+    </td>
+    <td align="center" width="110" height="90">
+      <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" alt="JavaScript" width="60" height="60"/>
+      <br>MongoDB
     </td>
   </tr>
 </table>
